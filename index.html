@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ronak Pote &amp; Panchadhatu Readymade Gahana Pasal | Golbazar, Siraha</title>
+<meta name="description" content="Pote and Panchadhatu readymade jewellery store in Golbazar-6, Siraha, Nepal. Shop online and order by WhatsApp.">
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  /* THEME COLOURS: change these to change the whole website */
+  tailwind.config = { theme: { extend: {
+    colors: { maroon:'#5A0F1C', wine:'#7E1A2B', gold:'#C9A227', lightgold:'#F0D77A', cream:'#FBF6EA', ink:'#2B1B17' },
+    fontFamily: { display:['Cinzel','serif'], body:['Poppins','sans-serif'], script:['Great Vibes','cursive'] }
+  } } };
+</script>
+<!-- Google Fonts and Font Awesome -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+  html { scroll-behavior:smooth; }
+  body { font-family:'Poppins',sans-serif; }
+  section { scroll-margin-top:120px; }
+  .hero-bg { background:radial-gradient(circle at 80% 20%,rgba(201,162,39,.35),transparent 45%),linear-gradient(135deg,#3A0812,#5A0F1C 55%,#7E1A2B); }
+  .gold-text { background:linear-gradient(90deg,#C9A227,#F7E7A1,#C9A227); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .btn-gold { background:linear-gradient(90deg,#C9A227,#F0D77A,#C9A227); color:#3A0812; font-weight:600; }
+  .btn-gold:hover { filter:brightness(1.08); }
+  .field { width:100%; border:1px solid #d9c88f; border-radius:.6rem; padding:.65rem .8rem; background:#fff; color:#2B1B17; font-size:.95rem; }
+  .field:focus { outline:2px solid #C9A227; }
+  .card { transition:transform .2s, box-shadow .2s; }
+  .card:hover { transform:translateY(-4px); box-shadow:0 12px 25px rgba(90,15,28,.18); }
+</style>
+</head>
+
+<body class="bg-cream text-ink">
+
+<!-- =================== CUSTOMER PAGE =================== -->
+<div id="customerPage">
+
+  <!-- Top bar -->
+  <div class="bg-ink text-lightgold text-xs sm:text-sm text-center py-2 px-3">
+    <i class="fa-solid fa-location-dot"></i> Golbazar-6, Siraha, Nepal &nbsp;|&nbsp;
+    <a href="tel:+9779824757214"><i class="fa-solid fa-phone"></i> 9824757214</a>
+  </div>
+
+  <!-- Header with search, wishlist and cart -->
+  <header class="sticky top-0 z-30 bg-maroon text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center gap-3">
+      <a href="#home" class="flex items-center gap-2 mr-auto">
+        <i class="fa-solid fa-gem text-2xl text-gold"></i>
+        <span class="leading-tight">
+          <span class="block font-display text-lg sm:text-xl gold-text">RONAK</span>
+          <span class="block text-[10px] sm:text-xs">Pote &amp; Panchadhatu Readymade Gahana Pasal</span>
+        </span>
+      </a>
+      <div class="order-last md:order-none w-full md:w-80 relative">
+        <input id="search" type="search" placeholder="Search jewellery..." aria-label="Search products" class="w-full rounded-full py-2 pl-4 pr-10 text-ink text-sm">
+        <i class="fa-solid fa-magnifying-glass absolute right-4 top-3 text-wine"></i>
+      </div>
+      <button id="wishBtn" class="relative p-2" aria-label="Wishlist"><i class="fa-solid fa-heart text-xl"></i><span id="wishCount" class="absolute -top-1 -right-1 bg-gold text-ink text-[10px] font-bold rounded-full px-1.5">0</span></button>
+      <button id="cartBtn" class="relative p-2" aria-label="Cart"><i class="fa-solid fa-cart-shopping text-xl"></i><span id="cartCount" class="absolute -top-1 -right-1 bg-gold text-ink text-[10px] font-bold rounded-full px-1.5">0</span></button>
+    </div>
+    <!-- Navigation menu (scrolls sideways on small phones) -->
+    <nav class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 py-2 flex gap-5 overflow-x-auto whitespace-nowrap text-sm md:justify-center">
+        <a href="#home" class="hover:text-lightgold">Home</a>
+        <a href="#shop" class="hover:text-lightgold">Shop</a>
+        <a href="#services" class="hover:text-lightgold">Services</a>
+        <a href="#sell" class="hover:text-lightgold">Sell / Exchange</a>
+        <a href="#about" class="hover:text-lightgold">About</a>
+        <a href="#faq" class="hover:text-lightgold">FAQ</a>
+        <a href="#contact" class="hover:text-lightgold">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero-bg text-white">
+    <div class="max-w-5xl mx-auto px-4 py-16 sm:py-24 text-center">
+      <p class="tracking-[.3em] text-lightgold text-xs sm:text-sm mb-4">PANCHADHATU &bull; POTE &bull; READYMADE JEWELLERY</p>
+      <h1 class="font-display text-3xl sm:text-5xl leading-tight">Tradition That <span class="gold-text">Shines</span> With You</h1>
+      <!-- SHAYARI (Nepali slogan with English meaning) -->
+      <blockquote class="my-8 mx-auto max-w-2xl border-y border-gold/60 py-5">
+        <p lang="ne-Latn" class="font-script text-3xl sm:text-4xl text-lightgold">"Sun bhanda kam xoina, harayo bhane gham xoina"</p>
+        <p class="text-sm mt-2 text-white/80">No less charming than gold, with less to worry about if it is lost.</p>
+      </blockquote>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="#shop" class="btn-gold rounded-full px-7 py-3"><i class="fa-solid fa-bag-shopping"></i> Shop Now</a>
+        <a href="https://wa.me/9779824757214" target="_blank" rel="noopener" class="border border-gold rounded-full px-7 py-3 hover:bg-white/10"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop: categories, sorting, product grid -->
+  <section id="shop" class="max-w-7xl mx-auto px-4 py-14">
+    <h2 class="font-display text-3xl text-maroon text-center">Our Collection</h2>
+    <p class="text-center text-sm mt-2 mb-6">Choose your favourite, add it to the cart and place your order.</p>
+    <div id="categories" class="flex gap-2 overflow-x-auto pb-2 mb-4"></div>
+    <div class="flex justify-between items-center gap-3 mb-5">
+      <p id="resultCount" class="text-sm"></p>
+      <select id="sort" aria-label="Sort products" class="field !w-auto">
+        <option value="new">Newest first</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+    <div id="grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"></div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-white py-14">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="font-display text-3xl text-maroon text-center mb-8">Our Services</h2>
+      <div id="serviceList" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- Sell / Exchange gold and jewellery -->
+  <section id="sell" class="hero-bg text-white py-14">
+    <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-start">
+      <div>
+        <h2 class="font-display text-3xl gold-text">Sell or Exchange Gold &amp; Jewellery</h2>
+        <p class="mt-4 text-white/85">Send us the details of your item. We will contact you to discuss it.</p>
+        <ul class="mt-5 space-y-3 text-sm">
+          <li><i class="fa-solid fa-check text-gold"></i> The final price is decided only after checking the item at our shop.</li>
+          <li><i class="fa-solid fa-check text-gold"></i> Please bring your ID and the purchase bill, if you have it.</li>
+        </ul>
+      </div>
+      <form class="web3form bg-cream text-ink rounded-2xl p-5 space-y-3" data-subject="Sell / Exchange Request">
+        <input class="field" name="name" placeholder="Your name" required>
+        <input class="field" name="phone" type="tel" placeholder="Phone number" required>
+        <select class="field" name="request_type"><option>I want to sell</option><option>I want to exchange</option></select>
+        <input class="field" name="item" placeholder="Item and metal (e.g. gold ring)" required>
+        <input class="field" name="approx_weight" placeholder="Approximate weight (optional)">
+        <textarea class="field" name="message" rows="3" placeholder="More details (optional)"></textarea>
+        <input type="checkbox" name="botcheck" class="hidden" tabindex="-1">
+        <button class="btn-gold w-full rounded-lg py-3">Send Request</button>
+        <p class="status text-sm text-center" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-4xl mx-auto px-4 py-14 text-center">
+    <h2 class="font-display text-3xl text-maroon">About Our Store</h2>
+    <p class="mt-5 leading-relaxed">Ronak Pote and Panchadhatu Readymade Gahana Pasal is a jewellery store in Golbazar-6, Siraha, Nepal. We offer pote and panchadhatu readymade jewellery for daily wear, festivals, weddings and gifts. Visit our shop or order from our website.</p>
+    <p class="mt-4 text-sm bg-white border border-gold/50 rounded-xl p-4">Panchadhatu is a traditional five-metal alloy. It is not the same as pure gold. Please ask us about the material of any item before buying.</p>
+  </section>
+
+  <!-- How to order + FAQ -->
+  <section id="faq" class="bg-white py-14">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="font-display text-3xl text-maroon text-center mb-7">Frequently Asked Questions</h2>
+      <!-- Edit questions and answers here -->
+      <div class="space-y-3">
+        <details class="border border-gold/50 rounded-xl p-4"><summary class="font-semibold cursor-pointer">How do I order?</summary><p class="mt-2 text-sm">Add items to your cart, open the cart, fill in your details and send the order by WhatsApp or email. We will contact you to confirm it.</p></details>
+        <details class="border border-gold/50 rounded-xl p-4"><summary class="font-semibold cursor-pointer">How do I pay?</summary><p class="mt-2 text-sm">No online payment is taken on this website. We confirm the payment method with you when we confirm your order.</p></details>
+        <details class="border border-gold/50 rounded-xl p-4"><summary class="font-semibold cursor-pointer">Do you deliver?</summary><p class="mt-2 text-sm">Please contact us to check delivery to your area and the delivery charge.</p></details>
+        <details class="border border-gold/50 rounded-xl p-4"><summary class="font-semibold cursor-pointer">Can I return or exchange an item?</summary><p class="mt-2 text-sm">Please ask us about return and exchange conditions before you buy.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="font-display text-3xl text-maroon text-center mb-8">Contact Us</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="space-y-4">
+        <p><i class="fa-solid fa-location-dot text-wine w-6"></i> Golbazar-6, Siraha, Nepal</p>
+        <p><i class="fa-solid fa-phone text-wine w-6"></i> <a href="tel:+9779824757214">9824757214</a>, <a href="tel:+9779825711820">9825711820</a></p>
+        <p><i class="fa-brands fa-whatsapp text-wine w-6"></i> <a href="https://wa.me/9779824757214" target="_blank" rel="noopener">9824757214</a></p>
+        <p class="break-all"><i class="fa-solid fa-envelope text-wine w-6"></i> <a href="mailto:manjumayabishwakarma@gmail.com">manjumayabishwakarma@gmail.com</a></p>
+        <iframe title="Map of Golbazar, Siraha" class="w-full h-64 rounded-xl border border-gold" loading="lazy" src="https://www.google.com/maps?q=Golbazar,+Siraha,+Nepal&output=embed"></iframe>
+      </div>
+      <form class="web3form bg-white rounded-2xl shadow p-5 space-y-3" data-subject="Website Contact Message">
+        <input class="field" name="name" placeholder="Your name" required>
+        <input class="field" name="phone" type="tel" placeholder="Phone number" required>
+        <input class="field" name="email" type="email" placeholder="Email (optional)">
+        <textarea class="field" name="message" rows="5" placeholder="Your message" required></textarea>
+        <input type="checkbox" name="botcheck" class="hidden" tabindex="-1">
+        <button class="btn-gold w-full rounded-lg py-3">Send Message</button>
+        <p class="status text-sm text-center" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer: admin login (bottom-left corner), credit (bottom-right corner) -->
+  <footer class="bg-ink text-white/80 text-sm">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center">
+      <p class="font-display text-lg gold-text">Ronak Pote &amp; Panchadhatu Readymade Gahana Pasal</p>
+      <p class="mt-2">Golbazar-6, Siraha, Nepal</p>
+      <p class="mt-3">&copy; <span id="year"></span> All rights reserved.</p>
+    </div>
+    <div class="border-t border-white/10 px-4 pt-3 pb-20 sm:pb-4 flex justify-between items-center">
+      <button id="adminOpen" class="text-xs text-lightgold border border-gold/40 rounded-full px-3 py-1.5"><i class="fa-solid fa-lock"></i> Admin Login</button>
+      <span class="text-xs">Made by <b class="text-lightgold">Usan</b></span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/9779824757214" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed right-4 bottom-4 sm:bottom-16 z-20 bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-xl"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+<!-- =================== ADMIN PAGE =================== -->
+<div id="adminPage" class="hidden min-h-screen">
+  <header class="bg-maroon text-white px-4 py-4 flex flex-wrap gap-3 justify-between items-center">
+    <h1 class="font-display text-xl gold-text">Admin Dashboard</h1>
+    <button id="logout" class="border border-gold rounded-full px-4 py-1.5 text-sm"><i class="fa-solid fa-right-from-bracket"></i> Logout &amp; View Shop</button>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-4 space-y-6">
+    <!-- Very important instructions for the shop owner -->
+    <div class="bg-yellow-50 border-2 border-gold rounded-xl p-4 text-sm">
+      <p class="font-semibold"><i class="fa-solid fa-triangle-exclamation text-wine"></i> Important: how to make your changes visible to customers</p>
+      <p class="mt-1">Changes are saved only in this browser. After editing, click <b>Download Updated Website</b> and upload the new file to your hosting (rename it to <b>index.html</b>). Always keep a copy. Customer orders arrive by WhatsApp or email.</p>
+      <button id="publish" class="btn-gold rounded-lg px-5 py-2.5 mt-3"><i class="fa-solid fa-download"></i> Download Updated Website</button>
+    </div>
+
+    <div class="grid lg:grid-cols-5 gap-6 items-start">
+      <!-- Add / edit product -->
+      <form id="productForm" class="lg:col-span-2 bg-white rounded-2xl shadow p-5 space-y-3">
+        <h2 id="formTitle" class="font-display text-xl text-maroon">Add Product</h2>
+        <label class="block text-sm font-medium">Product photo
+          <input id="pPhoto" type="file" accept="image/*" class="field mt-1">
+        </label>
+        <img id="preview" alt="Photo preview" class="hidden w-full h-48 object-cover rounded-lg">
+        <input id="pName" class="field" placeholder="Product name" required>
+        <div class="grid grid-cols-2 gap-3">
+          <input id="pPrice" class="field" type="number" min="1" placeholder="Price (Rs.)" required>
+          <input id="pOld" class="field" type="number" min="0" placeholder="Old price (optional)">
+        </div>
+        <input id="pCategory" class="field" list="catList" placeholder="Category (e.g. Pote)" required>
+        <datalist id="catList"><option>Pote</option><option>Necklace</option><option>Bangles</option><option>Earrings</option><option>Rings</option><option>Bridal Set</option></datalist>
+        <textarea id="pDesc" class="field" rows="3" placeholder="Description"></textarea>
+        <label class="flex gap-2 text-sm"><input id="pStock" type="checkbox" checked> In stock</label>
+        <button class="btn-gold w-full rounded-lg py-3">Save Product</button>
+        <button type="button" id="cancelEdit" class="w-full text-sm underline">Clear form</button>
+        <p id="adminStatus" class="text-sm text-center" role="status"></p>
+      </form>
+
+      <!-- Product list -->
+      <div class="lg:col-span-3 bg-white rounded-2xl shadow p-5">
+        <h2 class="font-display text-xl text-maroon mb-3">All Products (<span id="adminCount">0</span>)</h2>
+        <div id="adminList" class="space-y-3"></div>
+      </div>
+    </div>
+  </main>
+  <p class="text-right text-xs p-4">Made by <b>Usan</b></p>
+</div>
+
+<!-- =================== POP-UP WINDOW (product, cart, wishlist, login) =================== -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-3">
+  <div class="bg-cream rounded-2xl w-full max-w-lg max-h-[92vh] overflow-y-auto p-5 relative" role="dialog" aria-modal="true">
+    <button id="modalClose" class="absolute right-4 top-3 text-2xl text-wine" aria-label="Close">&times;</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<!-- Small message that appears at the bottom -->
+<div id="toast" class="hidden fixed left-1/2 -translate-x-1/2 bottom-24 z-[60] bg-ink text-lightgold px-5 py-2 rounded-full text-sm shadow-lg text-center" role="status"></div>
+
+<!-- Published product data. Filled automatically by "Download Updated Website". Do not edit by hand. -->
+<script id="store-data" type="application/json">null</script>
+
+<script>
+/* Copy of the clean page, used to create the updated website file */
+const PAGE_SOURCE = document.documentElement.outerHTML;
+
+/* =================== SETTINGS (edit here) =================== */
+const CONFIG = {
+  web3formsKey: 'xxxx-xxxx-xxxx',   // <-- PASTE YOUR REAL WEB3FORMS ACCESS KEY HERE
+  whatsapp: '9779824757214',        // country code 977 + number
+  adminId: 'admin01',               // visible to anyone who views the page source
+  adminPassword: '0011'
+};
+
+/* SERVICES: [icon, title, description] */
+const SERVICES = [
+  ['fa-gem','Panchadhatu Jewellery','Readymade panchadhatu ornaments in traditional and modern styles.'],
+  ['fa-ring','Pote Collection','Pote for daily wear, Teej, weddings and special occasions.'],
+  ['fa-right-left','Buy, Sell & Exchange','Contact us to buy, sell or exchange gold and jewellery.'],
+  ['fa-mobile-screen','Easy Online Order','Browse online and send your order on WhatsApp or email.']
+];
+
+/* SAMPLE PRODUCTS: example prices only. Delete or edit them from the Admin page. */
+const SAMPLES = [
+  {id:'s1',name:'Traditional Pote Mala',price:450,old:0,category:'Pote',desc:'Sample product. Replace with your own photo, price and details.',stock:true,photo:'',sample:true},
+  {id:'s2',name:'Panchadhatu Bangles',price:1200,old:0,category:'Bangles',desc:'Sample product. Replace with your own photo, price and details.',stock:true,photo:'',sample:true},
+  {id:'s3',name:'Panchadhatu Necklace',price:2500,old:0,category:'Necklace',desc:'Sample product. Replace with your own photo, price and details.',stock:true,photo:'',sample:true},
+  {id:'s4',name:'Festive Earrings',price:650,old:0,category:'Earrings',desc:'Sample product. Replace with your own photo, price and details.',stock:true,photo:'',sample:true}
+];
+
+/* =================== HELPERS =================== */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => 'Rs. ' + Number(n).toLocaleString('en-IN');
+function load(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch (e) { return fallback; } }
+function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch (e) { return false; } }
+let toastTimer;
+function toast(msg) { $('toast').textContent = msg; $('toast').classList.remove('hidden'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('toast').classList.add('hidden'), 2500); }
+
+/* =================== DATA =================== */
+let published = null;
+try { published = JSON.parse($('store-data').textContent); } catch (e) {}
+const draft = load('ronak_draft', null);
+/* Use whichever is newer: the published file or this browser's saved edits */
+let store = published || {updatedAt:0, products:SAMPLES};
+if (draft && draft.updatedAt > store.updatedAt) store = draft;
+let products = store.products;
+let cart = load('ronak_cart', {});     // {productId: quantity}
+let wish = load('ronak_wish', []);
+let activeCat = 'All';
+const find = id => products.find(p => p.id === id);
+
+function picture(p, cls) {
+  return p.photo
+    ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}" class="${cls} object-cover">`
+    : `<div class="${cls} hero-bg flex items-center justify-center"><i class="fa-solid fa-gem text-gold text-3xl"></i></div>`;
+}
+
+/* =================== SHOP =================== */
+function renderShop() {
+  const cats = ['All', ...new Set(products.map(p => p.category))];
+  if (!cats.includes(activeCat)) activeCat = 'All';
+  $('categories').innerHTML = cats.map(c => `<button data-cat="${esc(c)}" class="whitespace-nowrap rounded-full border border-gold px-4 py-1.5 text-sm ${c === activeCat ? 'bg-maroon text-white' : 'bg-white'}">${esc(c)}</button>`).join('');
+  const q = $('search').value.trim().toLowerCase();
+  let list = products.filter(p => (activeCat === 'All' || p.category === activeCat) && `${p.name} ${p.category} ${p.desc}`.toLowerCase().includes(q)).reverse();
+  if ($('sort').value === 'low') list.sort((a,b) => a.price - b.price);
+  if ($('sort').value === 'high') list.sort((a,b) => b.price - a.price);
+  $('resultCount').textContent = list.length + ' product(s)';
+  $('grid').innerHTML = list.map(p => `
+    <article class="card bg-white rounded-xl overflow-hidden border border-gold/30 flex flex-col relative">
+      <button data-view="${p.id}" aria-label="View ${esc(p.name)}">${picture(p,'w-full h-40 sm:h-56')}</button>
+      <button data-wish="${p.id}" aria-label="Add to wishlist" class="absolute top-2 right-2 bg-white rounded-full w-9 h-9 shadow"><i class="${wish.includes(p.id) ? 'fa-solid' : 'fa-regular'} fa-heart text-wine"></i></button>
+      ${p.sample ? '<span class="absolute top-2 left-2 bg-gold text-ink text-[10px] font-bold rounded px-2 py-1">SAMPLE</span>' : ''}
+      <div class="p-3 flex flex-col flex-1">
+        <p class="text-[11px] uppercase text-wine">${esc(p.category)}</p>
+        <h3 class="font-medium text-sm sm:text-base">${esc(p.name)}</h3>
+        <p class="mt-1 mb-3"><b class="text-maroon">${money(p.price)}</b> ${p.old > p.price ? `<s class="text-xs text-gray-500">${money(p.old)}</s>` : ''}</p>
+        ${p.stock
+          ? `<button data-add="${p.id}" class="mt-auto btn-gold rounded-lg py-2 text-sm"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>`
+          : '<span class="mt-auto text-center text-sm text-gray-500 py-2">Out of stock</span>'}
+      </div>
+    </article>`).join('') || '<p class="col-span-full text-center py-10">No products found.</p>';
+}
+
+function updateCounts() {
+  /* Remove deleted or out-of-stock products from cart and wishlist */
+  for (const id in cart) if (!find(id) || !find(id).stock) delete cart[id];
+  wish = wish.filter(find);
+  $('cartCount').textContent = Object.values(cart).reduce((a,b) => a + b, 0);
+  $('wishCount').textContent = wish.length;
+  save('ronak_cart', cart); save('ronak_wish', wish);
+}
+
+function openModal(html) { $('modalBody').innerHTML = html; $('modal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+function closeModal() { $('modal').classList.add('hidden'); document.body.style.overflow = ''; }
+
+function showProduct(id) {
+  const p = find(id);
+  openModal(`${picture(p,'w-full h-72 rounded-xl mt-8')}
+    <h3 class="font-display text-2xl text-maroon mt-4">${esc(p.name)}</h3>
+    <p class="text-xl font-bold mt-1">${money(p.price)}</p>
+    <p class="text-sm mt-2 whitespace-pre-line">${esc(p.desc)}</p>
+    ${p.stock ? `<button data-add="${p.id}" class="btn-gold w-full rounded-lg py-3 mt-4">Add to Cart</button>` : '<p class="mt-4">Out of stock</p>'}`);
+}
+
+function showWishlist() {
+  openModal('<h3 class="font-display text-2xl text-maroon mb-4">My Wishlist</h3>' + (wish.map(id => { const p = find(id); return `
+    <div class="flex gap-3 items-center mb-3">${picture(p,'w-16 h-16 rounded-lg')}
+      <button data-view="${id}" class="flex-1 text-left text-sm">${esc(p.name)}<br><b>${money(p.price)}</b></button>
+      <button data-wish="${id}" data-from="wish" class="text-wine text-sm underline">Remove</button></div>`; }).join('') || '<p>Your wishlist is empty.</p>'));
+}
+
+/* =================== CART AND CHECKOUT =================== */
+const cartTotal = () => Object.entries(cart).reduce((sum,[id,qty]) => sum + find(id).price * qty, 0);
+
+function showCart() {
+  const items = Object.entries(cart);
+  if (!items.length) return openModal('<h3 class="font-display text-2xl text-maroon mb-4">My Cart</h3><p>Your cart is empty.</p>');
+  openModal(`<h3 class="font-display text-2xl text-maroon mb-4">My Cart</h3>
+    ${items.map(([id,qty]) => { const p = find(id); return `
+      <div class="flex gap-3 items-center mb-3">${picture(p,'w-16 h-16 rounded-lg')}
+        <div class="flex-1 text-sm">${esc(p.name)}${p.sample ? ' (sample)' : ''}<br><b>${money(p.price)}</b></div>
+        <button data-qty="${id}" data-step="-1" class="w-8 h-8 border rounded" aria-label="Decrease">-</button><span>${qty}</span>
+        <button data-qty="${id}" data-step="1" class="w-8 h-8 border rounded" aria-label="Increase">+</button></div>`; }).join('')}
+    <p class="text-right text-lg border-t pt-3">Total: <b>${money(cartTotal())}</b></p>
+    <p class="text-right text-xs">Delivery charge, if any, is confirmed separately.</p>
+    <form id="checkout" class="space-y-3 mt-4">
+      <h4 class="font-semibold">Delivery details</h4>
+      <input class="field" name="name" placeholder="Full name" required>
+      <input class="field" name="phone" type="tel" placeholder="Phone number" pattern="[0-9+ \\-]{7,16}" required>
+      <input class="field" name="address" placeholder="Delivery address" required>
+      <textarea class="field" name="note" rows="2" placeholder="Note (optional)"></textarea>
+      <button name="via" value="whatsapp" class="w-full bg-green-700 text-white rounded-lg py-3"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</button>
+      <button name="via" value="email" class="btn-gold w-full rounded-lg py-3"><i class="fa-solid fa-envelope"></i> Order by Email</button>
+      <p class="status text-sm text-center" role="status"></p>
+    </form>`);
+}
+
+/* =================== WEB3FORMS =================== */
+async function sendToEmail(data, subject) {
+  if (!CONFIG.web3formsKey || CONFIG.web3formsKey.startsWith('xxxx'))
+    throw new Error('Email service is not set up yet. Please contact us on WhatsApp: 9824757214.');
+  let result;
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method:'POST', headers:{'Content-Type':'application/json', Accept:'application/json'},
+      body: JSON.stringify({...data, access_key: CONFIG.web3formsKey, subject})
+    });
+    result = await res.json();
+  } catch (e) { throw new Error('Could not send. Check your internet or contact us on WhatsApp.'); }
+  if (!result.success) throw new Error('Could not send. Please contact us on WhatsApp.');
+}
+
+/* Contact form and Sell / Exchange form */
+document.querySelectorAll('.web3form').forEach(form => form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const status = form.querySelector('.status'), button = form.querySelector('button');
+  const data = Object.fromEntries(new FormData(form));
+  if (data.botcheck) return;   // spam protection
+  button.disabled = true; status.textContent = 'Sending...';
+  try { await sendToEmail(data, form.dataset.subject); form.reset(); status.textContent = 'Thank you! Your message has been sent.'; }
+  catch (err) { status.textContent = err.message; }
+  button.disabled = false;
+}));
+
+/* Checkout form */
+document.addEventListener('submit', async e => {
+  if (e.target.id !== 'checkout') return;
+  e.preventDefault();
+  const form = e.target, status = form.querySelector('.status');
+  const d = Object.fromEntries(new FormData(form));
+  const lines = Object.entries(cart).map(([id,q]) => { const p = find(id); return `${p.name}${p.sample ? ' (sample)' : ''} x ${q} = ${money(p.price * q)}`; }).join('\n');
+  const text = `NEW ORDER\n${lines}\nTotal: ${money(cartTotal())}\n\nName: ${d.name}\nPhone: ${d.phone}\nAddress: ${d.address}\nNote: ${d.note || '-'}`;
+  if (e.submitter && e.submitter.value === 'whatsapp') {
+    window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    status.textContent = 'WhatsApp opened. Press Send in WhatsApp to place your order. Your cart is kept here.';
+    return;
+  }
+  const buttons = form.querySelectorAll('button');
+  buttons.forEach(b => b.disabled = true); status.textContent = 'Sending order...';
+  try {
+    await sendToEmail({name:d.name, phone:d.phone, message:text}, 'New Website Order');
+    cart = {}; updateCounts();
+    openModal('<h3 class="font-display text-2xl text-maroon mt-6">Order Sent!</h3><p class="mt-3">Thank you. We will contact you to confirm your order.</p>');
+  } catch (err) { status.textContent = err.message; buttons.forEach(b => b.disabled = false); }
+});
+
+/* =================== CLICKS =================== */
+document.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  const d = b.dataset;
+  if (d.cat !== undefined) { activeCat = d.cat; renderShop(); }
+  if (d.view) showProduct(d.view);
+  if (d.add) { cart[d.add] = (cart[d.add] || 0) + 1; updateCounts(); toast('Added to cart'); }
+  if (d.wish) { wish = wish.includes(d.wish) ? wish.filter(i => i !== d.wish) : [...wish, d.wish]; updateCounts(); renderShop(); if (d.from === 'wish') showWishlist(); }
+  if (d.qty) { cart[d.qty] += Number(d.step); if (cart[d.qty] < 1) delete cart[d.qty]; updateCounts(); showCart(); }
+  if (d.edit) startEdit(d.edit);
+  if (d.del && confirm('Delete this product?')) { if (commit(products.filter(p => p.id !== d.del))) resetForm(); }
+});
+$('cartBtn').onclick = showCart;
+$('wishBtn').onclick = showWishlist;
+$('modalClose').onclick = closeModal;
+$('modal').addEventListener('mousedown', e => { if (e.target.id === 'modal') closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+$('search').addEventListener('input', () => { renderShop(); });
+$('search').addEventListener('keydown', e => { if (e.key === 'Enter') $('shop').scrollIntoView(); });
+$('sort').onchange = renderShop;
+
+/* =================== ADMIN LOGIN =================== */
+function showAdmin(on) {
+  $('adminPage').classList.toggle('hidden', !on);
+  $('customerPage').classList.toggle('hidden', on);
+  window.scrollTo(0,0);
+  if (on) renderAdmin(); else renderShop();
+}
+$('adminOpen').onclick = () => {
+  openModal(`<h3 class="font-display text-2xl text-maroon mb-4">Admin Login</h3>
+    <form id="loginForm" class="space-y-3">
+      <input class="field" name="uid" placeholder="Admin ID" autocomplete="username" required>
+      <input class="field" name="pw" type="password" placeholder="Password" autocomplete="current-password" required>
+      <button class="btn-gold w-full rounded-lg py-3">Login</button>
+      <p class="status text-sm text-center text-red-700" role="alert"></p>
+    </form>`);
+};
+document.addEventListener('submit', e => {
+  if (e.target.id !== 'loginForm') return;
+  e.preventDefault();
+  const d = new FormData(e.target);
+  if (d.get('uid').trim() === CONFIG.adminId && d.get('pw') === CONFIG.adminPassword) { closeModal(); resetForm(); showAdmin(true); }
+  else e.target.querySelector('.status').textContent = 'Wrong ID or password.';
+});
+$('logout').onclick = () => showAdmin(false);
+
+/* =================== ADMIN: PRODUCTS =================== */
+let editId = null, photoData = '', photoBusy = false;
+
+/* Save changes. Returns false if browser storage is full or blocked. */
+function commit(next) {
+  const nextStore = {updatedAt: Date.now(), products: next};
+  const ok = save('ronak_draft', nextStore);
+  store = nextStore; products = next;
+  updateCounts(); renderAdmin();
+  $('adminStatus').textContent = ok ? 'Saved. Now download the updated website.' : 'Browser storage is full or blocked. Download the updated website NOW, before closing this page.';
+  return true;
+}
+function renderAdmin() {
+  $('adminCount').textContent = products.length;
+  $('adminList').innerHTML = products.slice().reverse().map(p => `
+    <div class="flex gap-3 items-center border-b pb-3">${picture(p,'w-16 h-16 rounded-lg shrink-0')}
+      <div class="flex-1 min-w-0 text-sm"><b>${esc(p.name)}</b><br>${money(p.price)} &bull; ${esc(p.category)} ${p.stock ? '' : '&bull; Out of stock'} ${p.sample ? '&bull; Sample' : ''}</div>
+      <button data-edit="${p.id}" class="text-blue-800 p-2" aria-label="Edit"><i class="fa-solid fa-pen"></i> Edit</button>
+      <button data-del="${p.id}" class="text-red-700 p-2" aria-label="Delete"><i class="fa-solid fa-trash"></i></button>
+    </div>`).join('') || '<p class="text-sm">No products yet.</p>';
+}
+function setPreview(src) { photoData = src; $('preview').src = src; $('preview').classList.toggle('hidden', !src); }
+function resetForm() { $('productForm').reset(); editId = null; setPreview(''); $('formTitle').textContent = 'Add Product'; $('adminStatus').textContent = ''; }
+function startEdit(id) {
+  const p = find(id); resetForm(); editId = id;
+  $('pName').value = p.name; $('pPrice').value = p.price; $('pOld').value = p.old || '';
+  $('pCategory').value = p.category; $('pDesc').value = p.desc; $('pStock').checked = p.stock;
+  setPreview(p.photo); $('formTitle').textContent = 'Edit Product';
+  $('productForm').scrollIntoView({behavior:'smooth'});
+}
+$('cancelEdit').onclick = resetForm;
+
+/* Photo is made smaller automatically so the website stays fast */
+$('pPhoto').onchange = e => {
+  const file = e.target.files[0]; if (!file) return;
+  const img = new Image(), url = URL.createObjectURL(file);
+  photoBusy = true;
+  img.onload = () => {
+    const scale = Math.min(1, 700 / Math.max(img.width, img.height));
+    const canvas = document.createElement('canvas');
+    canvas.width = img.width * scale; canvas.height = img.height * scale;
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#fff'; ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    setPreview(canvas.toDataURL('image/jpeg', 0.75));
+    URL.revokeObjectURL(url); photoBusy = false;
+  };
+  img.onerror = () => { photoBusy = false; e.target.value = ''; $('adminStatus').textContent = 'This photo format is not supported. Use JPG or PNG.'; };
+  img.src = url;
+};
+
+$('productForm').onsubmit = e => {
+  e.preventDefault();
+  if (photoBusy) { $('adminStatus').textContent = 'Photo is still loading. Try again in a moment.'; return; }
+  const name = $('pName').value.trim(), price = Number($('pPrice').value), category = $('pCategory').value.trim();
+  if (!name || !category || !(price > 0)) { $('adminStatus').textContent = 'Enter a valid name, price and category.'; return; }
+  if (!editId && !photoData) { $('adminStatus').textContent = 'Please choose a product photo.'; return; }
+  const item = {id: editId || 'p' + Date.now(), name, price, old: Number($('pOld').value) || 0, category, desc: $('pDesc').value.trim(), stock: $('pStock').checked, photo: photoData, sample: false};
+  const next = editId ? products.map(p => p.id === editId ? item : p) : [...products, item];
+  const wasEdit = !!editId;
+  resetForm(); commit(next); toast(wasEdit ? 'Product updated' : 'Product added');
+};
+
+/* Creates a new HTML file that contains the latest products */
+$('publish').onclick = () => {
+  const doc = new DOMParser().parseFromString(PAGE_SOURCE, 'text/html');
+  doc.getElementById('store-data').textContent = JSON.stringify(store).replace(/</g, '\\u003c');
+  const blob = new Blob(['<!DOCTYPE html>\n' + doc.documentElement.outerHTML], {type:'text/html'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = 'index.html';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+/* =================== START =================== */
+$('year').textContent = new Date().getFullYear();
+$('serviceList').innerHTML = SERVICES.map(([icon,title,text]) => `
+  <div class="card text-center border border-gold/40 rounded-2xl p-6 bg-cream">
+    <i class="fa-solid ${icon} text-3xl text-gold"></i><h3 class="font-semibold text-maroon mt-3">${title}</h3><p class="text-sm mt-2">${text}</p></div>`).join('');
+updateCounts();
+renderShop();
+</script>
+</body>
+</html>
